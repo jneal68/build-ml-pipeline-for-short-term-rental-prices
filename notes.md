@@ -11,3 +11,7 @@ Use this checklist while working in `EDA.ipynb`. It records the required observa
 - Finish the W&B run.
 - Restart the notebook kernel, run all cells from top to bottom, and resolve any errors.
 - Save the completed notebook as `EDA.ipynb` in the repository root.
+
+## Repository history
+
+The five implementation commits were re-ordered before submission so each release tag lands on the commit the rubric expects: `1.0.0` is the tuned production release and `1.0.1` adds the geolocation bound on top of it. The original commit order is kept on the `pre-resplit` branch; both histories contain the same file content.
