@@ -74,7 +74,7 @@ For GitHub, open the
 and click **Fork**. Then clone your fork:
 
 ```bash
-git clone https://github.com/<your-github-username>/build-ml-pipeline-for-short-term-rental-prices.git
+git clone https://github.com/jneal68/build-ml-pipeline-for-short-term-rental-prices.git
 ```
 
 For Azure Repos, use **Import repository** to import the same official public starter URL:
@@ -598,7 +598,7 @@ received (``sample2.csv``):
 
 (be ready for a surprise, keep reading even if the command fails)
 ```bash
-> mlflow run <your-source-repository-clone-url> \
+> mlflow run https://github.com/jneal68/build-ml-pipeline-for-short-term-rental-prices.git \
              -v 1.0.0 \
              -P hydra_options="etl.sample='sample2.csv'"
 ```
@@ -634,9 +634,9 @@ you have trained your new model on the new data.
 
 Replace these fields in your copy of this README with your own links and platform choice:
 
-- **W&B project:** `https://wandb.ai/<username-or-team>/nyc_airbnb`
-- **Source repository platform:** `GitHub` or `Azure Repos`
-- **Source repository:** your actual GitHub repository URL or Azure Repos URL
+- **W&B project:** `https://wandb.ai/jneal68-western-governors-university/nyc_airbnb`
+- **Source repository platform:** `GitHub`
+- **Source repository:** `https://github.com/jneal68/build-ml-pipeline-for-short-term-rental-prices`
 
 Submit the same information in **Submission Details**:
 
